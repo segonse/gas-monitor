@@ -1,0 +1,28 @@
+{
+  "name": "gas-monitor",
+  "version": "1.0.0",
+  "description": "Multi-chain Gas Price Monitoring System with PostgreSQL",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "init-db": "node scripts/init_db.js",
+    "test": "node test.js",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop gas-monitor",
+    "pm2:restart": "pm2 restart gas-monitor",
+    "pm2:delete": "pm2 delete gas-monitor",
+    "pm2:logs": "pm2 logs gas-monitor",
+    "pm2:monit": "pm2 monit"
+  },
+  "keywords": ["gas", "ethereum", "blockchain", "monitoring", "postgresql"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "node-fetch": "^3.3.2",
+    "https-proxy-agent": "^7.0.2",
+    "dotenv": "^16.3.1",
+    "pm2": "^5.3.0"
+  }
+}
